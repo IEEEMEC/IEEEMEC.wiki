@@ -1,0 +1,1 @@
+The **IEEE SB** of **_Model Engineering College_** is a young and thriving group of enthusiastic engineering students, ready to make a change in the world by making engineering the most awesome profession. The Student Branch has lacked a good looking webpage for flaunting itself. Thus came up the idea to build one, with help from the students who run the SB.
